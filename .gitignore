@@ -1,0 +1,33 @@
+
+# Java / Spring Boot
+**/target/
+*.class
+*.jar
+*.war
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# React / Node.js
+**/node_modules/
+**/dist/
+**/coverage/
+*.tsbuildinfo
+
+# IDE
+**/.idea/
+**/.vscode/
+*.iml
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+*.log
+logs/
+
+# Operating system
+.DS_Store
+Thumbs.db
